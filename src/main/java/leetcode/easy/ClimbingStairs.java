@@ -1,4 +1,4 @@
-package leetcode.easy;
+package main.java.leetcode.easy;
 
 /**
  * Created by Siddendra on 23/05/2025.
